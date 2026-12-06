@@ -7,13 +7,12 @@
 package command
 
 import (
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
-
 	observatory "github.com/xtls/xray-core/app/observatory"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
 )
 
 const (
